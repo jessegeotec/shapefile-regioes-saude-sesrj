@@ -21,7 +21,7 @@ Este repositório reúne:
 * Com a edição salva na tabela de atributos, os limites municipais internos foram fundidos acessando Vetor > Ferramentas de Geoprocessamento > Dissolver > e selecionando o campo REG_SAUDE como parâmetro de agregação é gerado um novo arquivo vetorial com os polígonos das regiões de saúde.
 ---
 
-## 3. 
+## 3. Shapefiles
 * Shapefile zipado das divisões municipais do IBGE com a coluna das Regiões de Saúde do estado, antes de usar o dissolver: [RJ_MUN_IBGE.7z](RJ_MUN_IBGE.7z).
 * Shapefile zipado dos polígonos gerados após a função dissolver: [REG_SAUDE_EstRJ.7z](REG_SAUDE_EstRJ.7z).
 ---
