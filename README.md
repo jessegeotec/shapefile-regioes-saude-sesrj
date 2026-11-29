@@ -21,7 +21,7 @@ This repository includes:
 - With the edits saved in the attribute table, internal municipal boundaries were merged by navigating to **Vector > Geoprocessing Tools > Dissolve** and selecting the `REG_SAUDE` field as the dissolve parameter, generating a new vector file with the health region polygons.
 ---
 
-## 3. 
+## 3. Shapefiles
 - Zipped shapefile of the IBGE municipal boundaries containing the state's Health Regions column, prior to applying the dissolve tool: [RJ_MUN_IBGE.7z](RJ_MUN_IBGE.7z).
 - Zipped shapefile of the polygons generated after applying the dissolve tool: [REG_SAUDE_EstRJ.7z](REG_SAUDE_EstRJ.7z).
 ---
