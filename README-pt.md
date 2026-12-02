@@ -6,7 +6,7 @@
 ---
 
 ## 1. Contextualização
-* Diante da dificuldade em localizar arquivos vetoriais prontos e topologicamente atualizados com as **9 Regiões de Saúde do Estado do Rio de Janeiro**, este repositório disponibiliza a malha consolidada a partir da base municipal oficial do **IBGE (2024)** e da regionalização definida pela **Secretaria de Estado de Saúde (SES-RJ)**
+* Este repositório disponibiliza a malha consolidada a partir da base municipal oficial do **IBGE (2024)** e da regionalização definida pela **Secretaria de Estado de Saúde (SES-RJ)**
 * Para construir a camada, realizou-se o levantamento nominal dos 92 municípios fluminenses por região administrativa de saúde, seguido da classificação via expressão condicional (`CASE WHEN`) na **Calculadora de Campo** do **QGIS** e da agregação geométrica por meio da ferramenta **Dissolver**.
 
 Este repositório reúne:
