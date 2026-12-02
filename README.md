@@ -6,7 +6,7 @@
 ---
 
 ## 1. Background
-- Given the difficulty in finding ready-to-use and topologically updated vector files for the **9 Health Regions of the State of Rio de Janeiro**, this repository provides a consolidated layer built from the official **IBGE (2024)** municipal mesh and the regionalization defined by the **State Secretariat of Health (SES-RJ)**.
+- This repository provides a consolidated layer built from the official **IBGE (2024)** municipal mesh and the regionalization defined by the **State Secretariat of Health (SES-RJ)**.
 - To construct the layer, all 92 municipalities in Rio de Janeiro were mapped to their respective administrative health regions, followed by classification via a conditional expression (`CASE WHEN`) in the **QGIS Field Calculator** and geometric aggregation using the **Dissolve** tool.
 
 This repository includes:
